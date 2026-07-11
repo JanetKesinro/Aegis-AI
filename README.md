@@ -1,7 +1,8 @@
 # Aegis-AI: Secure Agentic AI Workflows 🛡️
 
-![Aegis-AI Header](https://via.placeholder.com/1200x400/000000/FFFFFF?text=Aegis-AI)
+<img width="2172" height="724" alt="Ageis AI" src="https://github.com/user-attachments/assets/80e49f33-2ec3-4d36-ac28-f2b36ddde527" />
 
+---
 > **Empowering organizations with autonomous, secure, and observable AI agents for cybersecurity and threat analysis.**
 
 ## 🌟 Overview
